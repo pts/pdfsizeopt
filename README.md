@@ -17,7 +17,7 @@ https://flattr.com/submit/auto?user_id=pts&url=https://github.com/pts/pdfsizeopt
 
 ## Getting started: how to run pdfsizeopt
 
-If it is your first time trying pdfizeopt, follow these instructions.
+If it is your first time trying pdfsizeopt, follow these instructions.
 (This section was updated on 2023-02-15.)
 
 It's easy to install and run pdfsizeopt on modern Linux and Windows systems
